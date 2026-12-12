@@ -1,0 +1,6 @@
+Miau-Aufnahme (nur im Installer enthalten, nicht im Repo):
+- meow-pixabay.ogg <- "Meowing Cat" von DRAGON-STUDIO, Pixabay-Inhaltslizenz
+  https://pixabay.com/de/sound-effects/natur-meowing-cat-401728/
+  Bearbeitet: nur das erste Miau (0-0,7 s), Stille abgeschnitten, leiser, ausgeblendet.
+
+Abhak-, Wieder-Abhak- und Lösch-Ton werden live im Programm erzeugt (WebAudio).

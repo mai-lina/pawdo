@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="panel" class="panel">
+    <img class="hang" src="../assets/hang.png" alt="">
+    <header>
+      <button id="prev" class="nav" title="Vorherige Woche"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div id="title-wrap" class="title-wrap" title="Zur aktuellen Woche">
+        <h1 id="title">Meine Woche</h1>
+        <p id="range" class="range"></p>
+      </div>
+      <button id="next" class="nav" title="Nächste Woche"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </header>
+    <main id="days" class="days"></main>
+    <footer>
+      <img class="mood on" data-mood="neutral" src="../assets/mood-neutral.png" alt="">
+      <img class="mood" data-mood="wave" src="../assets/mood-wave.png" alt="">
+      <img class="mood" data-mood="sleep" src="../assets/mood-sleep.png" alt="">
+      <img class="mood" data-mood="think" src="../assets/mood-think.png" alt="">
+      <button id="pet" class="pet" title="Streicheln"></button>
+    </footer>
+  </div>
+
+  <button id="tab" class="tab" title="Ein-/Ausfahren">
+    <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+    <span id="badge" class="badge hidden"></span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>

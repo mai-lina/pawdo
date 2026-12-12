@@ -1,0 +1,57 @@
+{
+  "name": "todo-katze",
+  "version": "0.5.0",
+  "description": "Super simple Wochen-Todo-Liste unten rechts am Bildschirmrand, mit Katze.",
+  "author": "mai-lina",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^31.3.1",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.mailina.todokatze",
+    "productName": "Pawdo",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "assets/mood-*.png",
+      "assets/hang.png",
+      "assets/tray.png",
+      "assets/tray@2x.png",
+      "assets/paper.jpg",
+      "assets/wave.svg",
+      "assets/fonts/**",
+      "assets/wave-weekend.svg",
+      "assets/cursor-paw.png",
+      "assets/cursor-paw@2x.png",
+      "assets/sounds/**",
+      "assets/cursor-pet.png",
+      "assets/cursor-pet@2x.png"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": false,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Pawdo",
+      "runAfterFinish": true,
+      "artifactName": "Pawdo-Setup-${version}.exe",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
+    }
+  }
+}

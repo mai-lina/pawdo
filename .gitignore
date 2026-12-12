@@ -1,0 +1,8 @@
+node_modules/
+dist/
+_datenumzug/
+miau-vorschau.html
+*.log
+assets/originals/
+Vorlagen/
+assets/sounds/*.ogg
